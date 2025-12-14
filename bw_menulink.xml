@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="fields" method="upgrade">
+    <name>plg_fields_bw_menulink</name>
+    <author>Barclay.Works Ltd.</author>
+    <creationDate>2025-12</creationDate>
+    <copyright>(C) 2025 Barclay.Works Ltd. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>PLG_FIELDS_BW_MENULINK_XML_DESCRIPTION</description>
+
+    <namespace path="src">Bw\Plugin\Fields\BwMenulink</namespace>
+
+    <files>
+        <folder plugin="bw_menulink">services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+        <folder>params</folder>
+        <folder>language</folder>
+    </files>
+
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_fields_bw_menulink.ini</language>
+        <language tag="en-GB">language/en-GB/plg_fields_bw_menulink.sys.ini</language>
+    </languages>
+
+    <updateservers>
+        <server type="extension" name="Barclay.Works Updates">https://www.barclay.works/updates/plugins/updates.xml</server>
+    </updateservers>
+</extension>

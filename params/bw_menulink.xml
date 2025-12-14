@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+    <fields name="fieldparams">
+        <fieldset name="fieldparams">
+            <!-- Menu Type Filter -->
+            <field
+                name="menu_type"
+                type="menu"
+                label="PLG_FIELDS_BW_MENULINK_PARAM_MENU_TYPE_LABEL"
+                description="PLG_FIELDS_BW_MENULINK_PARAM_MENU_TYPE_DESC"
+                default=""
+            >
+                <option value="">PLG_FIELDS_BW_MENULINK_ALL_MENUS</option>
+            </field>
+
+            <!-- Output Format -->
+            <field
+                name="output_format"
+                type="list"
+                label="PLG_FIELDS_BW_MENULINK_PARAM_OUTPUT_FORMAT_LABEL"
+                description="PLG_FIELDS_BW_MENULINK_PARAM_OUTPUT_FORMAT_DESC"
+                default="sef"
+            >
+                <option value="sef">PLG_FIELDS_BW_MENULINK_OUTPUT_SEF</option>
+                <option value="raw">PLG_FIELDS_BW_MENULINK_OUTPUT_RAW</option>
+            </field>
+        </fieldset>
+    </fields>
+</form>
