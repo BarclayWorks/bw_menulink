@@ -64,6 +64,9 @@ final class Bwmenulink extends FieldsPlugin
         // Client ID (0 = site, 1 = admin)
         $node->setAttribute('client_id', '0');
 
+        // Add empty "- Select -" option so no default is pre-selected
+        $node->setAttribute('select', 'true');
+
         // Set required if specified
         if ($field->required) {
             $node->setAttribute('required', 'true');

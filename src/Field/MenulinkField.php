@@ -65,9 +65,9 @@ class MenulinkField extends MenuitemField
      */
     public function postProcess($value, $group = null, ?\Joomla\Registry\Registry $input = null)
     {
-        // If empty or not numeric, return as-is
+        // If empty or not numeric, return empty string
         if (empty($value) || !is_numeric($value)) {
-            return $value;
+            return '';
         }
 
         $itemId = (int) $value;

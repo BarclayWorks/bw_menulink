@@ -5,8 +5,14 @@
     <creationDate>2025-12</creationDate>
     <copyright>(C) 2025 Barclay.Works Ltd. All rights reserved.</copyright>
     <license>GNU General Public License version 2 or later</license>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <description>PLG_FIELDS_BW_MENULINK_XML_DESCRIPTION</description>
+
+    <compatibility>
+        <cms>
+            <targetplatform name="joomla" version="5.4"/>
+        </cms>
+    </compatibility>
 
     <namespace path="src">Bw\Plugin\Fields\BwMenulink</namespace>
 
