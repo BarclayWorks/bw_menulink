@@ -72,6 +72,10 @@ final class Bwmenulink extends FieldsPlugin
             $node->setAttribute('required', 'true');
         }
 
+        // Add empty "- Select -" option so users can leave unselected
+        $option = $node->appendChild(new \DOMElement('option', '- Select Menu Item -'));
+        $option->setAttribute('value', '');
+
         return $node;
     }
 
@@ -106,13 +110,21 @@ final class Bwmenulink extends FieldsPlugin
         $params = $field->fieldparams;
         $outputFormat = $params->get('output_format', 'sef');
 
+        // Strip tag filter if configured
+        $stripTags = (bool) $params->get('strip_tag_filter', false);
+        if ($stripTags) {
+            $storedUrl = preg_replace('/[&?]filter_tag=[^&]*/', '', $storedUrl);
+            $storedUrl = str_replace('?&', '?', $storedUrl);
+            $storedUrl = rtrim($storedUrl, '?&');
+        }
+
         // Generate URL based on output format
         if ($outputFormat === 'raw') {
             // Return non-SEF URL as stored
             $url = $storedUrl;
         } else {
             // Return SEF URL (default)
-            $url = Route::link('site', $storedUrl, false);
+            $url = Route::_($storedUrl, false);
         }
 
         // Set the value on the field object for YOOtheme/template builders
